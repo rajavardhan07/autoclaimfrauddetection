@@ -1,0 +1,232 @@
+{
+  "batch_id": "BATCH-2024-W47",
+  "batch_name": "Weekly Auto Claims",
+  "submission_date": "2024-11-18",
+  "submitted_by": "auto_claims_intake",
+  "claims": [
+    {
+      "claim_id": "CLM-2024-0847",
+      "claimant": {
+        "name": "Marcus Webb",
+        "id": "C-4821",
+        "phone": "555-0147",
+        "email": "mwebb@email.com",
+        "address": "1422 Industrial Pkwy, Columbus, OH 43204"
+      },
+      "loss_date": "2024-11-01",
+      "report_date": "2024-11-04",
+      "loss_description": "Fleet truck rear-ended at intersection during delivery route. Driver reports vehicle was struck from behind while stopped at red light. Significant rear bumper, tailgate, and cargo area damage. Driver complains of neck and back pain.",
+      "claimed_amount": 42000.00,
+      "vehicle": {
+        "vin": "1FTFW1E53NFA12345",
+        "year": 2022,
+        "make": "Ford",
+        "model": "F-150",
+        "mileage": 47500
+      },
+      "provider": {
+        "id": "PRV-0093",
+        "name": "Elite Auto Body & Repair",
+        "type": "repair_shop"
+      },
+      "policy_number": "POL-COMM-88214",
+      "coverage_type": "commercial_auto_physical_damage"
+    },
+    {
+      "claim_id": "CLM-2024-0523",
+      "claimant": {
+        "name": "James Whitfield",
+        "id": "C-1293",
+        "phone": "555-0298",
+        "email": "jwhitfield@email.com",
+        "address": "834 Oak Ridge Dr, Cincinnati, OH 45202"
+      },
+      "loss_date": "2024-10-28",
+      "report_date": "2024-10-29",
+      "loss_description": "Delivery van rear-ended while making scheduled stop on route. Vehicle struck from behind by unknown driver who fled scene. Rear bumper, doors, and cargo area damaged. Driver reports whiplash and lower back strain. The claim was submitted slightly later than company policy dictates.",
+      "claimed_amount": 18750.00,
+      "vehicle": {
+        "vin": "1HGBH41JXMN109186",
+        "year": 2021,
+        "make": "Chevrolet",
+        "model": "Express 2500",
+        "mileage": 62300
+      },
+      "provider": {
+        "id": "PRV-0093",
+        "name": "Elite Auto Body & Repair",
+        "type": "repair_shop"
+      },
+      "policy_number": "POL-COMM-55102",
+      "coverage_type": "commercial_auto_liability"
+    },
+    {
+      "claim_id": "CLM-2024-0912",
+      "claimant": {
+        "name": "Dwayne Carter",
+        "id": "C-6633",
+        "phone": "555-0412",
+        "email": "dcarter@email.com",
+        "address": "2901 Commerce Blvd, Dayton, OH 45402"
+      },
+      "loss_date": "2024-11-08",
+      "report_date": "2024-11-11",
+      "loss_description": "Company box truck sideswiped on highway during morning commute. Extensive damage to driver side panels and mirror assembly. Driver transported to MedFirst Urgent Care for shoulder and neck evaluation. Attorney retained.",
+      "claimed_amount": 67500.00,
+      "vehicle": {
+        "vin": "3C4PDCAB5JT500123",
+        "year": 2020,
+        "make": "Freightliner",
+        "model": "M2 106",
+        "mileage": 89200
+      },
+      "provider": {
+        "id": "PRV-0221",
+        "name": "Apex Collision Center",
+        "type": "repair_shop"
+      },
+      "policy_number": "POL-COMM-77301",
+      "coverage_type": "commercial_auto_physical_damage"
+    },
+    {
+      "claim_id": "CLM-2024-0401",
+      "claimant": {
+        "name": "Sarah Mitchell",
+        "id": "C-2847",
+        "phone": "555-0533",
+        "email": "smitchell@email.com",
+        "address": "512 Maple Street, Dublin, OH 43017"
+      },
+      "loss_date": "2024-10-15",
+      "report_date": "2024-10-16",
+      "loss_description": "Fleet sedan struck a deer on rural highway during evening travel. Front bumper, hood, and windshield damage. The repair shop estimate seems slightly higher than typical deer strike repairs, and the driver delayed reporting the claim by 5 days. No injuries reported.",
+      "claimed_amount": 8200.00,
+      "vehicle": {
+        "vin": "WBAJB0C55JB084219",
+        "year": 2023,
+        "make": "Toyota",
+        "model": "Camry",
+        "mileage": 23100
+      },
+      "provider": {
+        "id": "PRV-0045",
+        "name": "Westside Auto Glass & Body",
+        "type": "repair_shop"
+      },
+      "policy_number": "POL-COMM-44208",
+      "coverage_type": "commercial_auto_comprehensive"
+    },
+    {
+      "claim_id": "CLM-2024-0655",
+      "claimant": {
+        "name": "Robert Kim",
+        "id": "C-3302",
+        "phone": "555-0621",
+        "email": "rkim@email.com",
+        "address": "1100 Technology Dr, Westerville, OH 43081"
+      },
+      "loss_date": "2024-10-22",
+      "report_date": "2024-10-22",
+      "loss_description": "Company vehicle damaged in parking garage. Driver misjudged clearance height, scraping roof and damaging roof rack. Minor cosmetic damage, no injuries. The repair facility added a minor unrelated diagnostic fee.",
+      "claimed_amount": 3400.00,
+      "vehicle": {
+        "vin": "5YJSA1E26MF123456",
+        "year": 2023,
+        "make": "Honda",
+        "model": "CR-V",
+        "mileage": 15800
+      },
+      "provider": {
+        "id": "PRV-0112",
+        "name": "Metro Dent Pros",
+        "type": "repair_shop"
+      },
+      "policy_number": "POL-COMM-33105",
+      "coverage_type": "commercial_auto_physical_damage"
+    },
+    {
+      "claim_id": "CLM-2024-0788",
+      "claimant": {
+        "name": "Angela Torres",
+        "id": "C-4102",
+        "phone": "555-0744",
+        "email": "atorres@email.com",
+        "address": "3305 Riverside Ave, Cleveland, OH 44113"
+      },
+      "loss_date": "2024-11-05",
+      "report_date": "2024-11-06",
+      "loss_description": "Delivery truck backed into loading dock bollard while maneuvering in tight warehouse area. Rear bumper and tail light assembly damaged. The provided photos are a bit blurry, making it hard to confirm the exact extent of the tail light damage, but it generally aligns with the story.",
+      "claimed_amount": 4800.00,
+      "vehicle": {
+        "vin": "1GCGG25K571123456",
+        "year": 2022,
+        "make": "GMC",
+        "model": "Savana 2500",
+        "mileage": 41200
+      },
+      "provider": {
+        "id": "PRV-0067",
+        "name": "Lakeside Body Works",
+        "type": "repair_shop"
+      },
+      "policy_number": "POL-COMM-66409",
+      "coverage_type": "commercial_auto_physical_damage"
+    },
+    {
+      "claim_id": "CLM-2024-0934",
+      "claimant": {
+        "name": "Thomas Bryant",
+        "id": "C-5518",
+        "phone": "555-0855",
+        "email": "tbryant@email.com",
+        "address": "780 Airport Hwy, Toledo, OH 43615"
+      },
+      "loss_date": "2024-11-12",
+      "report_date": "2024-11-13",
+      "loss_description": "Driver claims fleet pickup truck was T-boned at an intersection at 2 AM, just 12 hours after the policy was bound. No police report was filed. The repair estimate from a suspicious out-of-network provider includes replacing the entire engine block, which is completely unrelated to a minor side collision.",
+      "claimed_amount": 45200.00,
+      "vehicle": {
+        "vin": "1GCUYDED5MZ123789",
+        "year": 2021,
+        "make": "Chevrolet",
+        "model": "Silverado 1500",
+        "mileage": 55600
+      },
+      "provider": {
+        "id": "PRV-0034",
+        "name": "Northwest Collision Repair",
+        "type": "repair_shop"
+      },
+      "policy_number": "POL-COMM-22507",
+      "coverage_type": "commercial_auto_physical_damage"
+    },
+    {
+      "claim_id": "CLM-2024-0671",
+      "claimant": {
+        "name": "Patricia Nguyen",
+        "id": "C-3890",
+        "phone": "555-0962",
+        "email": "pnguyen@email.com",
+        "address": "1550 Corporate Park, Akron, OH 44308"
+      },
+      "loss_date": "2024-10-30",
+      "report_date": "2024-10-31",
+      "loss_description": "Company van windshield cracked by road debris on I-77. Small rock thrown by semi-truck ahead struck windshield, creating large spider crack. The replacement glass invoiced was OEM instead of aftermarket, increasing the cost slightly.",
+      "claimed_amount": 1200.00,
+      "vehicle": {
+        "vin": "2C4RDGCG7NR123456",
+        "year": 2022,
+        "make": "Ram",
+        "model": "ProMaster City",
+        "mileage": 33400
+      },
+      "provider": {
+        "id": "PRV-0045",
+        "name": "Westside Auto Glass & Body",
+        "type": "repair_shop"
+      },
+      "policy_number": "POL-COMM-44208",
+      "coverage_type": "commercial_auto_comprehensive"
+    }
+  ]
+}

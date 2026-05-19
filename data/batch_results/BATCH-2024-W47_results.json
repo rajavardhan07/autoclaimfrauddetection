@@ -1,0 +1,62 @@
+{
+  "batch_id": "BATCH-2024-W47",
+  "batch_name": "Weekly Auto Claims",
+  "total_claims": 1,
+  "processing_time_seconds": 167.2,
+  "tier_distribution": {
+    "critical": 0,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+  },
+  "results": [
+    {
+      "claim_id": "CLM-2024-0847",
+      "claimant_name": "Marcus Webb",
+      "claimed_amount": 42000.0,
+      "composite_score": 75.5,
+      "confidence": "high",
+      "priority_tier": "high",
+      "patterns_flagged": 4,
+      "pattern_scores": {
+        "duplicate_similar": 65,
+        "suspicious_timing": 80,
+        "inflated_amounts": 85,
+        "provider_network": 75
+      },
+      "has_report": true
+    }
+  ],
+  "provider_frequency": {
+    "PRV-0093": {
+      "name": "Elite Auto Body & Repair",
+      "count": 1,
+      "claim_ids": [
+        "CLM-2024-0847"
+      ]
+    }
+  },
+  "top_patterns": [
+    {
+      "pattern": "duplicate_similar",
+      "trigger_count": 1
+    },
+    {
+      "pattern": "suspicious_timing",
+      "trigger_count": 1
+    },
+    {
+      "pattern": "inflated_amounts",
+      "trigger_count": 1
+    },
+    {
+      "pattern": "provider_network",
+      "trigger_count": 1
+    }
+  ],
+  "a2a_agents_used": [
+    "Claim Data Enrichment Agent at http://localhost:8001",
+    "Fraud Pattern Analyzer Agent at http://localhost:8002",
+    "Investigation Report Generator Agent at http://localhost:8003"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-2024-0401",
+  "composite_score": 0.0,
+  "confidence": "low",
+  "priority_tier": "low",
+  "patterns_flagged": 0,
+  "pattern_scores": {
+    "duplicate_similar": 0,
+    "suspicious_timing": 0,
+    "inflated_amounts": 0,
+    "provider_network": 0
+  },
+  "analysis_response": "{\"claim_id\": \"CLM-2024-0401\", \"composite_score\": 0.0, \"confidence\": \"low\", \"priority_tier\": \"low\", \"patterns_flagged\": 0, \"pattern_scores\": {\"duplicate_similar\": 0, \"suspicious_timing\": 0, \"inflated_amounts\": 0, \"provider_network\": 0}, \"weights\": {\"duplicate_similar\": 0.3, \"suspicious_timing\": 0.2, \"inflated_amounts\": 0.25, \"provider_network\": 0.25}}\n"
+}

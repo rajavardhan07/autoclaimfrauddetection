@@ -1,0 +1,282 @@
+{
+  "POL-COMM-88214": {
+    "policy_number": "POL-COMM-88214",
+    "policyholder": "Webb Fleet Services LLC",
+    "inception_date": "2024-09-18",
+    "expiration_date": "2025-09-18",
+    "days_since_inception": 44,
+    "days_until_expiration": 321,
+    "coverage_type": "commercial_auto_physical_damage",
+    "coverage_limits": {
+      "per_occurrence": 500000,
+      "aggregate": 1000000,
+      "deductible": 2500
+    },
+    "premium_amount": 18500.00,
+    "premium_payment_history": [
+      {"date": "2024-09-18", "amount": 4625.00, "status": "paid"},
+      {"date": "2024-10-18", "amount": 4625.00, "status": "paid"}
+    ],
+    "recent_policy_changes": [
+      {
+        "change_date": "2024-10-28",
+        "change_type": "vehicle_addition",
+        "details": "Added VIN 1FTFW1E53NFA12345 (2022 Ford F-150) to fleet policy"
+      },
+      {
+        "change_date": "2024-10-15",
+        "change_type": "coverage_increase",
+        "details": "Increased liability coverage from $500,000 to $1,000,000"
+      }
+    ],
+    "vehicles_on_policy": [
+      {"vin": "1FTFW1E53NFA12345", "date_added": "2024-10-28"},
+      {"vin": "1FTFW1E53NFA67890", "date_added": "2024-09-18"},
+      {"vin": "1FTFW1E53NFA11111", "date_added": "2024-09-18"}
+    ],
+    "policy_status": "active",
+    "lapse_history": []
+  },
+  "POL-COMM-55102": {
+    "policy_number": "POL-COMM-55102",
+    "policyholder": "Whitfield Delivery Co",
+    "inception_date": "2023-01-15",
+    "expiration_date": "2025-01-15",
+    "days_since_inception": 652,
+    "days_until_expiration": 78,
+    "coverage_type": "commercial_auto_liability",
+    "coverage_limits": {
+      "per_occurrence": 300000,
+      "aggregate": 600000,
+      "deductible": 1000
+    },
+    "premium_amount": 12200.00,
+    "premium_payment_history": [
+      {"date": "2024-10-15", "amount": 3050.00, "status": "paid"},
+      {"date": "2024-07-15", "amount": 3050.00, "status": "paid"},
+      {"date": "2024-04-15", "amount": 3050.00, "status": "paid"},
+      {"date": "2024-01-15", "amount": 3050.00, "status": "paid"}
+    ],
+    "recent_policy_changes": [],
+    "vehicles_on_policy": [
+      {"vin": "1HGBH41JXMN109186", "date_added": "2023-01-15"}
+    ],
+    "policy_status": "active",
+    "lapse_history": []
+  },
+  "POL-COMM-77301": {
+    "policy_number": "POL-COMM-77301",
+    "policyholder": "Carter Commercial Transport",
+    "inception_date": "2022-03-01",
+    "expiration_date": "2025-03-01",
+    "days_since_inception": 976,
+    "days_until_expiration": 120,
+    "coverage_type": "commercial_auto_physical_damage",
+    "coverage_limits": {
+      "per_occurrence": 750000,
+      "aggregate": 1500000,
+      "deductible": 5000
+    },
+    "premium_amount": 28500.00,
+    "premium_payment_history": [
+      {"date": "2024-09-01", "amount": 7125.00, "status": "paid"},
+      {"date": "2024-06-01", "amount": 7125.00, "status": "late_paid"},
+      {"date": "2024-03-01", "amount": 7125.00, "status": "paid"},
+      {"date": "2023-12-01", "amount": 7125.00, "status": "paid"}
+    ],
+    "recent_policy_changes": [],
+    "vehicles_on_policy": [
+      {"vin": "3C4PDCAB5JT500123", "date_added": "2022-03-01"},
+      {"vin": "3C4PDCAB5JT500456", "date_added": "2022-03-01"}
+    ],
+    "policy_status": "active",
+    "lapse_history": [
+      {"lapse_date": "2024-06-15", "reinstate_date": "2024-06-22"}
+    ]
+  },
+  "POL-COMM-44208": {
+    "policy_number": "POL-COMM-44208",
+    "policyholder": "Mitchell Corporate Services",
+    "inception_date": "2022-06-01",
+    "expiration_date": "2025-06-01",
+    "days_since_inception": 883,
+    "days_until_expiration": 212,
+    "coverage_type": "commercial_auto_comprehensive",
+    "coverage_limits": {
+      "per_occurrence": 250000,
+      "aggregate": 500000,
+      "deductible": 500
+    },
+    "premium_amount": 8500.00,
+    "premium_payment_history": [
+      {"date": "2024-09-01", "amount": 2125.00, "status": "paid"},
+      {"date": "2024-06-01", "amount": 2125.00, "status": "paid"}
+    ],
+    "recent_policy_changes": [],
+    "vehicles_on_policy": [
+      {"vin": "WBAJB0C55JB084219", "date_added": "2022-06-01"},
+      {"vin": "2C4RDGCG7NR123456", "date_added": "2022-06-01"}
+    ],
+    "policy_status": "active",
+    "lapse_history": []
+  },
+  "POL-COMM-33105": {
+    "policy_number": "POL-COMM-33105",
+    "policyholder": "Kim Technology Solutions",
+    "inception_date": "2023-04-01",
+    "expiration_date": "2025-04-01",
+    "days_since_inception": 597,
+    "days_until_expiration": 133,
+    "coverage_type": "commercial_auto_physical_damage",
+    "coverage_limits": {
+      "per_occurrence": 200000,
+      "aggregate": 400000,
+      "deductible": 1000
+    },
+    "premium_amount": 7200.00,
+    "premium_payment_history": [
+      {"date": "2024-10-01", "amount": 1800.00, "status": "paid"},
+      {"date": "2024-07-01", "amount": 1800.00, "status": "paid"}
+    ],
+    "recent_policy_changes": [],
+    "vehicles_on_policy": [
+      {"vin": "5YJSA1E26MF123456", "date_added": "2023-04-01"},
+      {"vin": "19XFC2F59NE012345", "date_added": "2023-04-01"}
+    ],
+    "policy_status": "active",
+    "lapse_history": []
+  },
+  "POL-COMM-66409": {
+    "policy_number": "POL-COMM-66409",
+    "policyholder": "Torres Logistics Inc",
+    "inception_date": "2021-11-01",
+    "expiration_date": "2025-11-01",
+    "days_since_inception": 1114,
+    "days_until_expiration": 347,
+    "coverage_type": "commercial_auto_physical_damage",
+    "coverage_limits": {
+      "per_occurrence": 300000,
+      "aggregate": 600000,
+      "deductible": 1500
+    },
+    "premium_amount": 9800.00,
+    "premium_payment_history": [
+      {"date": "2024-11-01", "amount": 2450.00, "status": "paid"},
+      {"date": "2024-08-01", "amount": 2450.00, "status": "paid"}
+    ],
+    "recent_policy_changes": [],
+    "vehicles_on_policy": [
+      {"vin": "1GCGG25K571123456", "date_added": "2021-11-01"}
+    ],
+    "policy_status": "active",
+    "lapse_history": []
+  },
+  "POL-COMM-22507": {
+    "policy_number": "POL-COMM-22507",
+    "policyholder": "Bryant Construction Fleet",
+    "inception_date": "2022-08-15",
+    "expiration_date": "2025-08-15",
+    "days_since_inception": 820,
+    "days_until_expiration": 270,
+    "coverage_type": "commercial_auto_physical_damage",
+    "coverage_limits": {
+      "per_occurrence": 400000,
+      "aggregate": 800000,
+      "deductible": 2000
+    },
+    "premium_amount": 14200.00,
+    "premium_payment_history": [
+      {"date": "2024-08-15", "amount": 3550.00, "status": "paid"},
+      {"date": "2024-05-15", "amount": 3550.00, "status": "paid"}
+    ],
+    "recent_policy_changes": [],
+    "vehicles_on_policy": [
+      {"vin": "1GCUYDED5MZ123789", "date_added": "2022-08-15"}
+    ],
+    "policy_status": "active",
+    "lapse_history": []
+  },
+  "POL-COMM-99801": {
+    "policy_number": "POL-COMM-99801",
+    "policyholder": "Romanov Freight LLC",
+    "inception_date": "2024-08-01",
+    "expiration_date": "2025-08-01",
+    "days_since_inception": 105,
+    "days_until_expiration": 260,
+    "coverage_type": "motor_truck_cargo",
+    "coverage_limits": {
+      "per_occurrence": 500000,
+      "aggregate": 1000000,
+      "deductible": 10000
+    },
+    "premium_amount": 35000.00,
+    "premium_payment_history": [
+      {"date": "2024-08-01", "amount": 17500.00, "status": "paid"},
+      {"date": "2024-11-01", "amount": 17500.00, "status": "paid"}
+    ],
+    "recent_policy_changes": [
+      {
+        "change_date": "2024-11-01",
+        "change_type": "coverage_increase",
+        "details": "Increased cargo coverage from $250,000 to $500,000 per occurrence"
+      }
+    ],
+    "vehicles_on_policy": [
+      {"vin": "3AKJHHDR8NSNX1234", "date_added": "2024-08-01"}
+    ],
+    "policy_status": "active",
+    "lapse_history": [
+      {"lapse_date": "2024-07-15", "reinstate_date": "2024-08-01"}
+    ]
+  },
+  "POL-COMM-55302": {
+    "policy_number": "POL-COMM-55302",
+    "policyholder": "Kowalski Service Fleet",
+    "inception_date": "2023-03-01",
+    "expiration_date": "2025-03-01",
+    "days_since_inception": 629,
+    "days_until_expiration": 102,
+    "coverage_type": "commercial_auto_physical_damage",
+    "coverage_limits": {
+      "per_occurrence": 200000,
+      "aggregate": 400000,
+      "deductible": 1000
+    },
+    "premium_amount": 8800.00,
+    "premium_payment_history": [
+      {"date": "2024-09-01", "amount": 2200.00, "status": "paid"},
+      {"date": "2024-06-01", "amount": 2200.00, "status": "paid"}
+    ],
+    "recent_policy_changes": [],
+    "vehicles_on_policy": [
+      {"vin": "1FTBW2CM5NKA56789", "date_added": "2023-03-01"}
+    ],
+    "policy_status": "active",
+    "lapse_history": []
+  },
+  "POL-COMM-88512": {
+    "policy_number": "POL-COMM-88512",
+    "policyholder": "Henderson Distribution Co",
+    "inception_date": "2022-09-01",
+    "expiration_date": "2025-09-01",
+    "days_since_inception": 809,
+    "days_until_expiration": 287,
+    "coverage_type": "commercial_auto_physical_damage",
+    "coverage_limits": {
+      "per_occurrence": 350000,
+      "aggregate": 700000,
+      "deductible": 1500
+    },
+    "premium_amount": 11500.00,
+    "premium_payment_history": [
+      {"date": "2024-09-01", "amount": 2875.00, "status": "paid"},
+      {"date": "2024-06-01", "amount": 2875.00, "status": "paid"}
+    ],
+    "recent_policy_changes": [],
+    "vehicles_on_policy": [
+      {"vin": "1GC4YNE73NF987654", "date_added": "2022-09-01"}
+    ],
+    "policy_status": "active",
+    "lapse_history": []
+  }
+}

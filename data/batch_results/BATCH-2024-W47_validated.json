@@ -1,0 +1,62 @@
+{
+  "batch_id": "BATCH-2024-W47",
+  "batch_name": "Weekly Auto Claims",
+  "valid_claims": [
+    {
+      "claim_id": "CLM-2024-0847",
+      "claimant": {
+        "name": "Marcus Webb",
+        "id": "C-4821",
+        "phone": "555-0147",
+        "email": "mwebb@email.com",
+        "address": "1422 Industrial Pkwy, Columbus, OH 43204"
+      },
+      "loss_date": "2024-11-01",
+      "report_date": "2024-11-04",
+      "loss_description": "Fleet truck rear-ended at intersection during delivery route. Driver reports vehicle was struck from behind while stopped at red light. Significant rear bumper, tailgate, and cargo area damage. Driver complains of neck and back pain.",
+      "claimed_amount": 42000.0,
+      "vehicle": {
+        "vin": "1FTFW1E53NFA12345",
+        "year": 2022,
+        "make": "Ford",
+        "model": "F-150",
+        "mileage": 47500
+      },
+      "provider": {
+        "id": "PRV-0093",
+        "name": "Elite Auto Body & Repair",
+        "type": "repair_shop"
+      },
+      "policy_number": "POL-COMM-88214",
+      "coverage_type": "commercial_auto_physical_damage"
+    },
+    {
+      "claim_id": "CLM-2024-0523",
+      "claimant": {
+        "name": "James Whitfield",
+        "id": "C-1293",
+        "phone": "555-0298",
+        "email": "jwhitfield@email.com",
+        "address": "834 Oak Ridge Dr, Cincinnati, OH 45202"
+      },
+      "loss_date": "2024-10-28",
+      "report_date": "2024-10-29",
+      "loss_description": "Delivery van rear-ended while making scheduled stop on route. Vehicle struck from behind by unknown driver who fled scene. Rear bumper, doors, and cargo area damaged. Driver reports whiplash and lower back strain. The claim was submitted slightly later than company policy dictates.",
+      "claimed_amount": 18750.0,
+      "vehicle": {
+        "vin": "1HGBH41JXMN109186",
+        "year": 2021,
+        "make": "Chevrolet",
+        "model": "Express 2500",
+        "mileage": 62300
+      },
+      "provider": {
+        "id": "PRV-0093",
+        "name": "Elite Auto Body & Repair",
+        "type": "repair_shop"
+      },
+      "policy_number": "POL-COMM-55102",
+      "coverage_type": "commercial_auto_liability"
+    }
+  ]
+}

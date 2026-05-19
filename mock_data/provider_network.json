@@ -1,0 +1,130 @@
+{
+  "PRV-0093": {
+    "provider_id": "PRV-0093",
+    "provider_name": "Elite Auto Body & Repair",
+    "provider_type": "repair_shop",
+    "license_status": "active",
+    "total_claims_served": 47,
+    "average_billing_amount": 32500.00,
+    "regional_average_billing": 11500.00,
+    "billing_ratio": 2.83,
+    "referral_connections": [
+      {"provider_id": "PRV-0188", "provider_name": "MedFirst Urgent Care", "shared_claims": 18},
+      {"provider_id": "PRV-0245", "provider_name": "Henderson & Associates Law", "shared_claims": 14},
+      {"provider_id": "PRV-0221", "provider_name": "Apex Collision Center", "shared_claims": 8}
+    ],
+    "geographic_service_area": "Columbus Metro, OH",
+    "claims_outside_service_area": 6,
+    "flagged_claims_count": 8
+  },
+  "PRV-0221": {
+    "provider_id": "PRV-0221",
+    "provider_name": "Apex Collision Center",
+    "provider_type": "repair_shop",
+    "license_status": "under_investigation",
+    "total_claims_served": 62,
+    "average_billing_amount": 41200.00,
+    "regional_average_billing": 14800.00,
+    "billing_ratio": 2.78,
+    "referral_connections": [
+      {"provider_id": "PRV-0188", "provider_name": "MedFirst Urgent Care", "shared_claims": 22},
+      {"provider_id": "PRV-0245", "provider_name": "Henderson & Associates Law", "shared_claims": 19},
+      {"provider_id": "PRV-0093", "provider_name": "Elite Auto Body & Repair", "shared_claims": 8}
+    ],
+    "geographic_service_area": "Dayton Metro, OH",
+    "claims_outside_service_area": 11,
+    "flagged_claims_count": 14
+  },
+  "PRV-0188": {
+    "provider_id": "PRV-0188",
+    "provider_name": "MedFirst Urgent Care",
+    "provider_type": "medical",
+    "license_status": "active",
+    "total_claims_served": 55,
+    "average_billing_amount": 18500.00,
+    "regional_average_billing": 6200.00,
+    "billing_ratio": 2.98,
+    "referral_connections": [
+      {"provider_id": "PRV-0093", "provider_name": "Elite Auto Body & Repair", "shared_claims": 18},
+      {"provider_id": "PRV-0221", "provider_name": "Apex Collision Center", "shared_claims": 22},
+      {"provider_id": "PRV-0245", "provider_name": "Henderson & Associates Law", "shared_claims": 25}
+    ],
+    "geographic_service_area": "Central Ohio",
+    "claims_outside_service_area": 3,
+    "flagged_claims_count": 11
+  },
+  "PRV-0245": {
+    "provider_id": "PRV-0245",
+    "provider_name": "Henderson & Associates Law",
+    "provider_type": "attorney",
+    "license_status": "active",
+    "total_claims_served": 38,
+    "average_billing_amount": 15200.00,
+    "regional_average_billing": 7500.00,
+    "billing_ratio": 2.03,
+    "referral_connections": [
+      {"provider_id": "PRV-0093", "provider_name": "Elite Auto Body & Repair", "shared_claims": 14},
+      {"provider_id": "PRV-0221", "provider_name": "Apex Collision Center", "shared_claims": 19},
+      {"provider_id": "PRV-0188", "provider_name": "MedFirst Urgent Care", "shared_claims": 25}
+    ],
+    "geographic_service_area": "Southwest Ohio",
+    "claims_outside_service_area": 2,
+    "flagged_claims_count": 5
+  },
+  "PRV-0045": {
+    "provider_id": "PRV-0045",
+    "provider_name": "Westside Auto Glass & Body",
+    "provider_type": "repair_shop",
+    "license_status": "active",
+    "total_claims_served": 120,
+    "average_billing_amount": 5800.00,
+    "regional_average_billing": 5500.00,
+    "billing_ratio": 1.05,
+    "referral_connections": [],
+    "geographic_service_area": "Dublin/Westerville, OH",
+    "claims_outside_service_area": 0,
+    "flagged_claims_count": 0
+  },
+  "PRV-0112": {
+    "provider_id": "PRV-0112",
+    "provider_name": "Metro Dent Pros",
+    "provider_type": "repair_shop",
+    "license_status": "active",
+    "total_claims_served": 85,
+    "average_billing_amount": 4200.00,
+    "regional_average_billing": 4000.00,
+    "billing_ratio": 1.05,
+    "referral_connections": [],
+    "geographic_service_area": "Columbus Metro, OH",
+    "claims_outside_service_area": 0,
+    "flagged_claims_count": 0
+  },
+  "PRV-0067": {
+    "provider_id": "PRV-0067",
+    "provider_name": "Lakeside Body Works",
+    "provider_type": "repair_shop",
+    "license_status": "active",
+    "total_claims_served": 95,
+    "average_billing_amount": 6100.00,
+    "regional_average_billing": 5800.00,
+    "billing_ratio": 1.05,
+    "referral_connections": [],
+    "geographic_service_area": "Cleveland Metro, OH",
+    "claims_outside_service_area": 0,
+    "flagged_claims_count": 0
+  },
+  "PRV-0034": {
+    "provider_id": "PRV-0034",
+    "provider_name": "Northwest Collision Repair",
+    "provider_type": "repair_shop",
+    "license_status": "active",
+    "total_claims_served": 110,
+    "average_billing_amount": 9200.00,
+    "regional_average_billing": 8800.00,
+    "billing_ratio": 1.05,
+    "referral_connections": [],
+    "geographic_service_area": "Toledo Metro, OH",
+    "claims_outside_service_area": 0,
+    "flagged_claims_count": 0
+  }
+}

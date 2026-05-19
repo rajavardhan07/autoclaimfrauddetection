@@ -1,0 +1,20 @@
+{
+    "kevin": {
+        "user_id": "kevin_torres",
+        "name": "Kevin Torres",
+        "role": "Junior SIU Analyst",
+        "experience_level": "junior",
+        "years_experience": 2,
+        "response_style": "detailed",
+        "formatting_guidance": "Provide step-by-step explanations. Define SIU terminology. Walk through evidence item by item. Include benchmarks and context for all data values. Explain what each fraud pattern means and why it matters."
+    },
+    "diana": {
+        "user_id": "diana_okafor",
+        "name": "Diana Okafor",
+        "role": "Senior SIU Lead",
+        "experience_level": "senior",
+        "years_experience": 14,
+        "response_style": "concise",
+        "formatting_guidance": "Provide concise tables and statistical summaries. Skip terminology definitions. Focus on high-confidence flags only. Use data tables for comparisons. Include only scores >40 unless asked."
+    }
+}

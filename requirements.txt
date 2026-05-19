@@ -1,0 +1,21 @@
+# Google ADK & Gemini
+google-adk>=1.0.0
+google-genai>=1.0.0
+
+# A2A Protocol (Official SDK)
+a2a-sdk>=1.0.0
+httpx>=0.28.0
+starlette>=0.46.0
+uvicorn>=0.34.0
+sse-starlette>=2.3.0
+pydantic>=2.11.0
+
+# Arize Cloud + OpenTelemetry
+arize-phoenix[evals]
+openinference-instrumentation-google-genai
+opentelemetry-api
+opentelemetry-sdk
+opentelemetry-exporter-otlp
+
+# Utilities
+python-dotenv>=1.0.0

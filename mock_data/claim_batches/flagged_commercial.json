@@ -1,0 +1,176 @@
+{
+  "batch_id": "BATCH-2024-F12",
+  "batch_name": "Flagged Commercial Claims",
+  "submission_date": "2024-11-20",
+  "submitted_by": "siu_referral_queue",
+  "claims": [
+    {
+      "claim_id": "CLM-2024-1101",
+      "claimant": {
+        "name": "Victor Romanov",
+        "id": "C-7201",
+        "phone": "555-1101",
+        "email": "vromanov@email.com",
+        "address": "4401 Freight Rd, Toledo, OH 43612"
+      },
+      "loss_date": "2024-11-14",
+      "report_date": "2024-11-18",
+      "loss_description": "Semi-truck cargo shift during highway transit caused rollover on I-75 exit ramp. Cab and trailer sustained major structural damage. Driver treated at hospital for concussion and lacerations. Cargo of electronics reported total loss.",
+      "claimed_amount": 185000.00,
+      "vehicle": {
+        "vin": "3AKJHHDR8NSNX1234",
+        "year": 2019,
+        "make": "Freightliner",
+        "model": "Cascadia",
+        "mileage": 342000
+      },
+      "provider": {
+        "id": "PRV-0221",
+        "name": "Apex Collision Center",
+        "type": "repair_shop"
+      },
+      "policy_number": "POL-COMM-99801",
+      "coverage_type": "motor_truck_cargo"
+    },
+    {
+      "claim_id": "CLM-2024-1102",
+      "claimant": {
+        "name": "Linda Kowalski",
+        "id": "C-7302",
+        "phone": "555-1102",
+        "email": "lkowalski@email.com",
+        "address": "892 Commerce Circle, Findlay, OH 45840"
+      },
+      "loss_date": "2024-11-10",
+      "report_date": "2024-11-11",
+      "loss_description": "Fleet van struck pothole on municipal road causing front axle damage and tire blowout. Vehicle swerved into guardrail. Front end, wheel assembly, and alignment damaged. No injuries.",
+      "claimed_amount": 9500.00,
+      "vehicle": {
+        "vin": "1FTBW2CM5NKA56789",
+        "year": 2022,
+        "make": "Ford",
+        "model": "Transit 250",
+        "mileage": 28700
+      },
+      "provider": {
+        "id": "PRV-0112",
+        "name": "Metro Dent Pros",
+        "type": "repair_shop"
+      },
+      "policy_number": "POL-COMM-55302",
+      "coverage_type": "commercial_auto_physical_damage"
+    },
+    {
+      "claim_id": "CLM-2024-1103",
+      "claimant": {
+        "name": "Dwayne Carter",
+        "id": "C-6633",
+        "phone": "555-0412",
+        "email": "dcarter@email.com",
+        "address": "2901 Commerce Blvd, Dayton, OH 45402"
+      },
+      "loss_date": "2024-11-15",
+      "report_date": "2024-11-18",
+      "loss_description": "Company box truck rear-ended at stop sign in commercial district. Extensive rear panel and frame damage. Driver reports neck stiffness and headaches. Treated at MedFirst Urgent Care. Attorney retained for injury claim.",
+      "claimed_amount": 54000.00,
+      "vehicle": {
+        "vin": "3C4PDCAB5JT500123",
+        "year": 2020,
+        "make": "Freightliner",
+        "model": "M2 106",
+        "mileage": 89800
+      },
+      "provider": {
+        "id": "PRV-0221",
+        "name": "Apex Collision Center",
+        "type": "repair_shop"
+      },
+      "policy_number": "POL-COMM-77301",
+      "coverage_type": "commercial_auto_liability"
+    },
+    {
+      "claim_id": "CLM-2024-1104",
+      "claimant": {
+        "name": "Michelle Park",
+        "id": "C-7450",
+        "phone": "555-1104",
+        "email": "mpark@email.com",
+        "address": "623 Innovation Way, Mason, OH 45040"
+      },
+      "loss_date": "2024-11-09",
+      "report_date": "2024-11-10",
+      "loss_description": "Company sedan damaged by falling tree branch during windstorm. Roof, hood, and windshield damage. Vehicle was parked in company lot during storm. No injuries. Weather service confirmed severe weather advisory.",
+      "claimed_amount": 6800.00,
+      "vehicle": {
+        "vin": "19XFC2F59NE012345",
+        "year": 2022,
+        "make": "Honda",
+        "model": "Civic",
+        "mileage": 19500
+      },
+      "provider": {
+        "id": "PRV-0045",
+        "name": "Westside Auto Glass & Body",
+        "type": "repair_shop"
+      },
+      "policy_number": "POL-COMM-33105",
+      "coverage_type": "commercial_auto_comprehensive"
+    },
+    {
+      "claim_id": "CLM-2024-1105",
+      "claimant": {
+        "name": "James Whitfield",
+        "id": "C-1293",
+        "phone": "555-0298",
+        "email": "jwhitfield@email.com",
+        "address": "834 Oak Ridge Dr, Cincinnati, OH 45202"
+      },
+      "loss_date": "2024-11-13",
+      "report_date": "2024-11-14",
+      "loss_description": "Delivery van rear-ended at traffic light while on scheduled route. Rear bumper, tailgate, and cargo compartment damage. Driver reports neck pain and stiffness. Seeking medical evaluation.",
+      "claimed_amount": 21300.00,
+      "vehicle": {
+        "vin": "1HGBH41JXMN109186",
+        "year": 2021,
+        "make": "Chevrolet",
+        "model": "Express 2500",
+        "mileage": 64100
+      },
+      "provider": {
+        "id": "PRV-0093",
+        "name": "Elite Auto Body & Repair",
+        "type": "repair_shop"
+      },
+      "policy_number": "POL-COMM-55102",
+      "coverage_type": "commercial_auto_liability"
+    },
+    {
+      "claim_id": "CLM-2024-1106",
+      "claimant": {
+        "name": "Gary Henderson",
+        "id": "C-7599",
+        "phone": "555-1106",
+        "email": "ghenderson@email.com",
+        "address": "2180 Distribution Way, Springfield, OH 45504"
+      },
+      "loss_date": "2024-11-16",
+      "report_date": "2024-11-17",
+      "loss_description": "Delivery truck tire blowout on I-70 causing vehicle to skid into median. Undercarriage, front suspension, and body panel damage. Driver reports minor knee bruising. Police report filed.",
+      "claimed_amount": 12400.00,
+      "vehicle": {
+        "vin": "1GC4YNE73NF987654",
+        "year": 2022,
+        "make": "Chevrolet",
+        "model": "Silverado 2500HD",
+        "mileage": 38900
+      },
+      "provider": {
+        "id": "PRV-0034",
+        "name": "Northwest Collision Repair",
+        "type": "repair_shop"
+      },
+      "policy_number": "POL-COMM-88512",
+      "coverage_type": "commercial_auto_physical_damage"
+    }
+  ]
+}

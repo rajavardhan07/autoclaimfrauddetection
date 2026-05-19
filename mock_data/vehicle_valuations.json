@@ -1,0 +1,205 @@
+{
+  "1FTFW1E53NFA12345": {
+    "vin": "1FTFW1E53NFA12345",
+    "year": 2022,
+    "make": "Ford",
+    "model": "F-150",
+    "market_value": 28500.00,
+    "salvage_value": 8500.00,
+    "total_loss_threshold": 21375.00,
+    "regional_repair_benchmarks": {
+      "minor_collision": {"low": 2500, "median": 4500, "high": 7500},
+      "major_collision": {"low": 8000, "median": 14000, "high": 22000},
+      "comprehensive": {"low": 500, "median": 2000, "high": 5000}
+    },
+    "prior_claims_on_vin": [
+      {"claim_id": "CLM-2024-0312", "date": "2024-06-15", "amount": 28500.00},
+      {"claim_id": "CLM-2024-0088", "date": "2024-02-10", "amount": 19800.00}
+    ],
+    "title_history": ["clean"]
+  },
+  "1HGBH41JXMN109186": {
+    "vin": "1HGBH41JXMN109186",
+    "year": 2021,
+    "make": "Chevrolet",
+    "model": "Express 2500",
+    "market_value": 32000.00,
+    "salvage_value": 9600.00,
+    "total_loss_threshold": 24000.00,
+    "regional_repair_benchmarks": {
+      "minor_collision": {"low": 3000, "median": 5500, "high": 9000},
+      "major_collision": {"low": 9000, "median": 16000, "high": 25000},
+      "comprehensive": {"low": 600, "median": 2500, "high": 6000}
+    },
+    "prior_claims_on_vin": [
+      {"claim_id": "CLM-2024-0087", "date": "2024-07-18", "amount": 17900.00},
+      {"claim_id": "CLM-2023-0655", "date": "2023-11-05", "amount": 12300.00}
+    ],
+    "title_history": ["clean"]
+  },
+  "3C4PDCAB5JT500123": {
+    "vin": "3C4PDCAB5JT500123",
+    "year": 2020,
+    "make": "Freightliner",
+    "model": "M2 106",
+    "market_value": 45000.00,
+    "salvage_value": 13500.00,
+    "total_loss_threshold": 33750.00,
+    "regional_repair_benchmarks": {
+      "minor_collision": {"low": 5000, "median": 9000, "high": 15000},
+      "major_collision": {"low": 15000, "median": 25000, "high": 40000},
+      "comprehensive": {"low": 1000, "median": 3500, "high": 8000}
+    },
+    "prior_claims_on_vin": [
+      {"claim_id": "CLM-2024-0602", "date": "2024-08-20", "amount": 45000.00},
+      {"claim_id": "CLM-2024-0299", "date": "2024-04-15", "amount": 22000.00}
+    ],
+    "title_history": ["clean", "rebuilt"]
+  },
+  "WBAJB0C55JB084219": {
+    "vin": "WBAJB0C55JB084219",
+    "year": 2023,
+    "make": "Toyota",
+    "model": "Camry",
+    "market_value": 26500.00,
+    "salvage_value": 7900.00,
+    "total_loss_threshold": 19875.00,
+    "regional_repair_benchmarks": {
+      "minor_collision": {"low": 2000, "median": 3800, "high": 6500},
+      "major_collision": {"low": 6000, "median": 11000, "high": 18000},
+      "comprehensive": {"low": 400, "median": 1800, "high": 4500}
+    },
+    "prior_claims_on_vin": [],
+    "title_history": ["clean"]
+  },
+  "5YJSA1E26MF123456": {
+    "vin": "5YJSA1E26MF123456",
+    "year": 2023,
+    "make": "Honda",
+    "model": "CR-V",
+    "market_value": 31000.00,
+    "salvage_value": 9300.00,
+    "total_loss_threshold": 23250.00,
+    "regional_repair_benchmarks": {
+      "minor_collision": {"low": 1500, "median": 3200, "high": 5500},
+      "major_collision": {"low": 5500, "median": 10500, "high": 17000},
+      "comprehensive": {"low": 300, "median": 1500, "high": 4000}
+    },
+    "prior_claims_on_vin": [],
+    "title_history": ["clean"]
+  },
+  "1GCGG25K571123456": {
+    "vin": "1GCGG25K571123456",
+    "year": 2022,
+    "make": "GMC",
+    "model": "Savana 2500",
+    "market_value": 34000.00,
+    "salvage_value": 10200.00,
+    "total_loss_threshold": 25500.00,
+    "regional_repair_benchmarks": {
+      "minor_collision": {"low": 2800, "median": 5200, "high": 8500},
+      "major_collision": {"low": 8500, "median": 15500, "high": 24000},
+      "comprehensive": {"low": 500, "median": 2200, "high": 5500}
+    },
+    "prior_claims_on_vin": [],
+    "title_history": ["clean"]
+  },
+  "1GCUYDED5MZ123789": {
+    "vin": "1GCUYDED5MZ123789",
+    "year": 2021,
+    "make": "Chevrolet",
+    "model": "Silverado 1500",
+    "market_value": 33500.00,
+    "salvage_value": 10000.00,
+    "total_loss_threshold": 25125.00,
+    "regional_repair_benchmarks": {
+      "minor_collision": {"low": 2500, "median": 4800, "high": 8000},
+      "major_collision": {"low": 8000, "median": 14500, "high": 23000},
+      "comprehensive": {"low": 450, "median": 2000, "high": 5000}
+    },
+    "prior_claims_on_vin": [],
+    "title_history": ["clean"]
+  },
+  "2C4RDGCG7NR123456": {
+    "vin": "2C4RDGCG7NR123456",
+    "year": 2022,
+    "make": "Ram",
+    "model": "ProMaster City",
+    "market_value": 27000.00,
+    "salvage_value": 8100.00,
+    "total_loss_threshold": 20250.00,
+    "regional_repair_benchmarks": {
+      "minor_collision": {"low": 2000, "median": 3500, "high": 6000},
+      "major_collision": {"low": 6000, "median": 11500, "high": 19000},
+      "comprehensive": {"low": 350, "median": 1600, "high": 4000}
+    },
+    "prior_claims_on_vin": [],
+    "title_history": ["clean"]
+  },
+  "3AKJHHDR8NSNX1234": {
+    "vin": "3AKJHHDR8NSNX1234",
+    "year": 2019,
+    "make": "Freightliner",
+    "model": "Cascadia",
+    "market_value": 65000.00,
+    "salvage_value": 19500.00,
+    "total_loss_threshold": 48750.00,
+    "regional_repair_benchmarks": {
+      "minor_collision": {"low": 8000, "median": 15000, "high": 25000},
+      "major_collision": {"low": 25000, "median": 42000, "high": 60000},
+      "comprehensive": {"low": 2000, "median": 5000, "high": 12000}
+    },
+    "prior_claims_on_vin": [
+      {"claim_id": "CLM-2023-0710", "date": "2023-07-14", "amount": 120000.00}
+    ],
+    "title_history": ["clean", "rebuilt"]
+  },
+  "1FTBW2CM5NKA56789": {
+    "vin": "1FTBW2CM5NKA56789",
+    "year": 2022,
+    "make": "Ford",
+    "model": "Transit 250",
+    "market_value": 38000.00,
+    "salvage_value": 11400.00,
+    "total_loss_threshold": 28500.00,
+    "regional_repair_benchmarks": {
+      "minor_collision": {"low": 3000, "median": 5500, "high": 9000},
+      "major_collision": {"low": 9000, "median": 16500, "high": 26000},
+      "comprehensive": {"low": 600, "median": 2500, "high": 6000}
+    },
+    "prior_claims_on_vin": [],
+    "title_history": ["clean"]
+  },
+  "19XFC2F59NE012345": {
+    "vin": "19XFC2F59NE012345",
+    "year": 2022,
+    "make": "Honda",
+    "model": "Civic",
+    "market_value": 23000.00,
+    "salvage_value": 6900.00,
+    "total_loss_threshold": 17250.00,
+    "regional_repair_benchmarks": {
+      "minor_collision": {"low": 1500, "median": 3000, "high": 5000},
+      "major_collision": {"low": 5000, "median": 9500, "high": 16000},
+      "comprehensive": {"low": 300, "median": 1400, "high": 3500}
+    },
+    "prior_claims_on_vin": [],
+    "title_history": ["clean"]
+  },
+  "1GC4YNE73NF987654": {
+    "vin": "1GC4YNE73NF987654",
+    "year": 2022,
+    "make": "Chevrolet",
+    "model": "Silverado 2500HD",
+    "market_value": 42000.00,
+    "salvage_value": 12600.00,
+    "total_loss_threshold": 31500.00,
+    "regional_repair_benchmarks": {
+      "minor_collision": {"low": 3000, "median": 5500, "high": 9000},
+      "major_collision": {"low": 9000, "median": 16000, "high": 26000},
+      "comprehensive": {"low": 600, "median": 2500, "high": 6000}
+    },
+    "prior_claims_on_vin": [],
+    "title_history": ["clean"]
+  }
+}
